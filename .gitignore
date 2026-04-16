@@ -1,0 +1,4 @@
+ansible.log
+target-key.pem
+db/
+*.pem
